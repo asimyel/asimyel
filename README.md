@@ -7,7 +7,7 @@ My interests include post-quantum cryptography, theoretical computer science, co
 ## Research
 
 - **Post-Quantum Cryptography:** Undergraduate research in multivariate digital signatures and algebraic cryptanalysis with Dr. Mehmet Sabir Kiraz.
-- **[Collision Model](https://github.com/USERNAME/collision-model):** NSF REU research at New York Institute of Technology on forecasting online harassment, using stochastic models and statistical inference on about one million messages.
+- **[Collision Model](https://github.com/asimyel/collision-model):** NSF REU research at New York Institute of Technology on forecasting online harassment, using stochastic models and statistical inference on about one million messages.
 
 ## Teaching
 
