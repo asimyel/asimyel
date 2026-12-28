@@ -12,7 +12,7 @@ My interests include post-quantum cryptography, theoretical computer science, co
 ## Teaching
 
 - Teaching Assistant for Probability and Statistics (Fall 2026) and incoming Teaching Assistant for Calculus III (Spring 2027) at Stony Brook University.
-- [Learn Math with Asim](https://www.youtube.com/@learnmathwithasim): 65+ educational videos covering differential equations, calculus, number theory, and abstract algebra.
+- [Learn Math with Asim](https://www.youtube.com/@learnmathwithasim): 75+ educational videos covering differential equations, calculus, number theory, and abstract algebra.
 
 ## Technical Skills
 
